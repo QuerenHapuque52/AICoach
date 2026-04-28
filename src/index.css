@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lexend:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Lexend", ui-sans-serif, system-ui, sans-serif;
+
+  --color-brand-primary: #455e8c;
+  --color-brand-primary-container: #5e77a7;
+  --color-brand-on-primary: #ffffff;
+  --color-brand-secondary: #4e5e81;
+  --color-brand-secondary-container: #c7d7ff;
+  --color-brand-on-secondary-container: #4d5d80;
+  --color-brand-tertiary: #1f6a08;
+  --color-brand-tertiary-container: #3a8424;
+  --color-brand-surface: #f9f9ff;
+  --color-brand-surface-container: #ecedf5;
+  --color-brand-surface-container-low: #f2f3fb;
+  --color-brand-on-surface: #191c21;
+  --color-brand-on-surface-variant: #434752;
+  --color-brand-outline: #737783;
+  --color-brand-outline-variant: #c3c6d4;
+
+  --radius-xl: 1.5rem;
+  --radius-2xl: 2rem;
+}
+
+@layer utilities {
+  .glass-card {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+  }
+}
+
+body {
+  @apply bg-brand-surface text-brand-on-surface font-sans;
+}
+
+h1, h2, h3, .font-display {
+  @apply font-display;
+}
